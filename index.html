@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KBFA | Koto Balli Football Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --navy: #1b3664;
+        --gold: #f9d03c;
+      }
+      .bg-navy {
+        background-color: var(--navy);
+      }
+      .text-navy {
+        color: var(--navy);
+      }
+      .bg-gold {
+        background-color: var(--gold);
+      }
+      .text-gold {
+        color: var(--gold);
+      }
+      .border-gold {
+        border-color: var(--gold);
+      }
+      .mobile-menu {
+        transition: transform 0.3s ease-in-out;
+      }
+      .mobile-menu.hidden-menu {
+        transform: translateX(100%);
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 font-sans text-slate-900 overflow-x-hidden">
+    <nav class="bg-navy text-white sticky top-0 z-50 shadow-xl">
+      <div
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <div class="flex items-center space-x-3">
+          <img
+            src="assets/logo.jpeg"
+            alt="KBFA Logo"
+            class="w-12 h-12 rounded-full border-2 border-gold"
+          />
+        </div>
+
+        <div
+          class="hidden lg:flex space-x-8 text-xs font-bold uppercase tracking-widest items-center"
+        >
+          <a href="about.html" class="hover:text-gold transition">About</a>
+          <a href="#pathway" class="hover:text-gold transition">Pathway</a>
+          <a href="#programs" class="hover:text-gold transition">Programs</a>
+          <a href="#showcase" class="hover:text-gold transition">Showcase</a>
+          <a href="#impact" class="hover:text-gold transition">Impact</a>
+          <a
+            href="#support"
+            class="bg-gold text-navy px-5 py-2 rounded shadow-lg hover:bg-white transition"
+            >Support Us</a
+          >
+        </div>
+
+        <button
+          id="menu-btn"
+          class="lg:hidden text-gold text-2xl focus:outline-none"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="fixed inset-0 bg-navy z-40 flex flex-col items-center justify-center space-y-8 text-2xl font-bold uppercase mobile-menu hidden-menu lg:hidden"
+      >
+        <button
+          id="close-btn"
+          class="absolute top-6 right-6 text-gold text-4xl"
+        >
+          &times;
+        </button>
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="about.html" class="mobile-link">About</a>
+        <a href="#pathway" class="mobile-link">Pathway</a>
+        <a href="#programs" class="mobile-link">Programs</a>
+        <a href="#showcase" class="mobile-link">Showcase</a>
+        <a href="#support" class="text-gold mobile-link">Support KBFA</a>
+      </div>
+    </nav>
+
+    <header
+      class="relative min-h-[90vh] flex items-center bg-navy text-white overflow-hidden"
+    >
+      <div class="absolute inset-0 z-0 opacity-30">
+        <img src="assets/hero.jpeg" class="w-full h-full object-cover" />
+      </div>
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="max-w-4xl" data-aos="fade-right">
+          <h1
+            class="text-5xl md:text-8xl font-black mb-6 leading-none uppercase"
+          >
+            Developing <span class="text-gold">Talent.</span><br />Creating
+            Opportunity.
+          </h1>
+          <p
+            class="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl font-light"
+          >
+            Koto Balli Football Academy (KBFA) develops talented young players
+            through structured training while creating pathways to professional
+            football locally and internationally
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a
+              href="#"
+              class="bg-gold text-navy px-10 py-4 rounded-full font-black uppercase tracking-wider hover:scale-105 transition shadow-2xl"
+              >Join Academy</a
+            >
+            <a
+              href="#showcase"
+              class="border-2 border-white px-10 py-4 rounded-full font-black uppercase tracking-wider hover:bg-white hover:text-navy transition"
+              >Scout Players</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="about" class="py-24 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <div data-aos="fade-up">
+            <h2 class="text-gold font-black uppercase tracking-widest mb-2">
+              Our Story
+            </h2>
+            <h3 class="text-4xl md:text-5xl font-black text-navy mb-6">
+              Rooted in Manduar, Dreaming Globally.
+            </h3>
+            <p class="text-slate-600 leading-relaxed mb-6">
+              Explain the origins of the academy, the importance of football in
+              The Gambia, and the connection to the Koto Balli forest identity.
+              Our vision is to develop world-class players while creating
+              lasting community impact.
+            </p>
+            <div class="grid grid-cols-2 gap-6 mt-8">
+              <div class="border-l-4 border-gold pl-4">
+                <h4 class="font-bold text-navy uppercase">Mission</h4>
+                <p class="text-sm text-slate-500">
+                  Structured development and education support.
+                </p>
+              </div>
+              <div class="border-l-4 border-gold pl-4">
+                <h4 class="font-bold text-navy uppercase">Impact</h4>
+                <p class="text-sm text-slate-500">
+                  Creating pathways to pro football locally and internationally.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="relative" data-aos="zoom-in">
+            <img
+              src="assets/WhatsApp Image 2026-03-11 at 7.43.51 AM (4).jpeg"
+              class="rounded-3xl shadow-2xl"
+            />
+            <div
+              class="absolute -bottom-6 -left-6 bg-gold p-8 rounded-2xl hidden md:block"
+            >
+              <p class="text-navy font-black text-3xl">100%</p>
+              <p class="text-navy text-xs uppercase font-bold">
+                Commitment to Growth
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="showcase" class="py-24 bg-slate-100">
+      <div class="container mx-auto px-6 text-center mb-16">
+        <h2
+          class="text-4xl md:text-5xl font-black text-navy uppercase italic"
+          data-aos="fade-down"
+        >
+          Player Showcase
+        </h2>
+        <p class="text-slate-500 mt-4">
+          Highlighting academy players for scouts and clubs.
+        </p>
+      </div>
+      <div
+        class="container mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+      >
+        <div
+          class="bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-gold group h-max"
+          data-aos="fade-up"
+        >
+          <div class="h-[auto] bg-slate-300 overflow-hidden">
+            <img
+              src="assets/player-proile-1.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+          </div>
+          <div class="p-6">
+            <h4 class="font-black text-xl text-navy">Academy Prospect</h4>
+            <p class="text-gold font-bold mb-4">Forward / U18</p>
+            <div
+              class="flex justify-between text-sm border-t pt-4 text-slate-500 font-medium"
+            >
+              <span>Height: 175cm</span>
+              <span>Foot: Right</span>
+            </div>
+            <button
+              class="w-full mt-6 py-2 bg-navy text-white rounded font-bold hover:bg-gold hover:text-navy transition"
+            >
+              View Profile
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-gold group h-max"
+          data-aos="fade-up"
+        >
+          <div class="h-[auto] bg-slate-300 overflow-hidden">
+            <img
+              src="assets/player-profile-2.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+          </div>
+          <div class="p-6">
+            <h4 class="font-black text-xl text-navy">Academy Prospect</h4>
+            <p class="text-gold font-bold mb-4">Left Back / U18</p>
+            <div
+              class="flex justify-between text-sm border-t pt-4 text-slate-500 font-medium"
+            >
+              <span>Height: 186cm</span>
+              <span>Foot: left</span>
+            </div>
+            <button
+              class="w-full mt-6 py-2 bg-navy text-white rounded font-bold hover:bg-gold hover:text-navy transition"
+            >
+              View Profile
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-gold group h-max"
+          data-aos="fade-up"
+        >
+          <div class="h-[auto] bg-slate-300 overflow-hidden">
+            <img
+              src="assets/player-profile-3.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+          </div>
+          <div class="p-6">
+            <h4 class="font-black text-xl text-navy">Academy Prospect</h4>
+            <p class="text-gold font-bold mb-4">Forward / U18</p>
+            <div
+              class="flex justify-between text-sm border-t pt-4 text-slate-500 font-medium"
+            >
+              <span>Height: 178cm</span>
+              <span>Foot: Right</span>
+            </div>
+            <button
+              class="w-full mt-6 py-2 bg-navy text-white rounded font-bold hover:bg-gold hover:text-navy transition"
+            >
+              View Profile
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="impact"
+      class="py-24 bg-navy text-white relative overflow-hidden"
+    >
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="max-w-3xl">
+          <h2 class="text-gold font-black uppercase tracking-widest mb-2">
+            Community Impact
+          </h2>
+          <h3 class="text-4xl md:text-5xl font-black mb-8">
+            Football as a Tool for Youth Development.
+          </h3>
+          <ul class="space-y-4 text-lg">
+            <li class="flex items-center space-x-3" data-aos="fade-left">
+              <i class="fas fa-check-circle text-gold"></i>
+              <span>Village Tournaments & School Partnership.</span>
+            </li>
+            <li
+              class="flex items-center space-x-3"
+              data-aos="fade-left"
+              data-aos-delay="100"
+            >
+              <i class="fas fa-check-circle text-gold"></i>
+              <span>Mentorship & Life Skills Session.</span>
+            </li>
+            <li
+              class="flex items-center space-x-3"
+              data-aos="fade-left"
+              data-aos-delay="200"
+            >
+              <i class="fas fa-check-circle text-gold"></i>
+              <span>Future Goal: Scholarship Program.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="py-24 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2
+            class="text-gold font-black uppercase tracking-widest mb-2"
+            data-aos="fade-up"
+          >
+            Training Pathways
+          </h2>
+          <h3
+            class="text-4xl md:text-5xl font-black text-navy uppercase italic"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            Our Academy Programs
+          </h3>
+          <div class="w-24 h-2 bg-gold mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div
+            class="p-8 border border-slate-200 rounded-2xl hover:border-gold transition-all group shadow-sm hover:shadow-md"
+            data-aos="zoom-in"
+          >
+            <div
+              class="w-14 h-14 bg-navy rounded-lg flex items-center justify-center mb-6 group-hover:bg-gold transition-colors"
+            >
+              <i
+                class="fas fa-seedling text-gold group-hover:text-navy text-xl"
+              ></i>
+            </div>
+            <h4 class="text-xl font-bold text-navy mb-3">Grassroots Academy</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Beginner training focused on introducing the fundamentals of the
+              game in a fun, safe, and engaging environment for our youngest
+              talents.
+            </p>
+          </div>
+
+          <div
+            class="p-8 border border-slate-200 rounded-2xl hover:border-gold transition-all group shadow-sm hover:shadow-md"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          >
+            <div
+              class="w-14 h-14 bg-navy rounded-lg flex items-center justify-center mb-6 group-hover:bg-gold transition-colors"
+            >
+              <i
+                class="fas fa-project-diagram text-gold group-hover:text-navy text-xl"
+              ></i>
+            </div>
+            <h4 class="text-xl font-bold text-navy mb-3">Academy Program</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Structured development focusing on technical ball mastery,
+              tactical awareness, and the core pillars of the KBFA football
+              philosophy.
+            </p>
+          </div>
+
+          <div
+            class="p-8 border border-slate-200 rounded-2xl hover:border-gold transition-all group shadow-sm hover:shadow-md"
+            data-aos="zoom-in"
+            data-aos-delay="200"
+          >
+            <div
+              class="w-14 h-14 bg-navy rounded-lg flex items-center justify-center mb-6 group-hover:bg-gold transition-colors"
+            >
+              <i
+                class="fas fa-trophy text-gold group-hover:text-navy text-xl"
+              ></i>
+            </div>
+            <h4 class="text-xl font-bold text-navy mb-3">
+              Elite Development Squad
+            </h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              High-level intensive training for top-tier players ready to
+              transition into professional pathways locally and internationally.
+            </p>
+          </div>
+
+          <div
+            class="p-8 border border-slate-200 rounded-2xl hover:border-gold transition-all group shadow-sm hover:shadow-md"
+            data-aos="zoom-in"
+            data-aos-delay="300"
+          >
+            <div
+              class="w-14 h-14 bg-navy rounded-lg flex items-center justify-center mb-6 group-hover:bg-gold transition-colors"
+            >
+              <i
+                class="fas fa-venus text-gold group-hover:text-navy text-xl"
+              ></i>
+            </div>
+            <h4 class="text-xl font-bold text-navy mb-3">
+              Girls Football Program
+            </h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              A dedicated program designed to increase female participation and
+              provide elite technical development for young women in football.
+            </p>
+          </div>
+
+          <div
+            class="p-8 border border-slate-200 rounded-2xl hover:border-gold transition-all group shadow-sm hover:shadow-md"
+            data-aos="zoom-in"
+            data-aos-delay="400"
+          >
+            <div
+              class="w-14 h-14 bg-navy rounded-lg flex items-center justify-center mb-6 group-hover:bg-gold transition-colors"
+            >
+              <i
+                class="fas fa-calendar-alt text-gold group-hover:text-navy text-xl"
+              ></i>
+            </div>
+            <h4 class="text-xl font-bold text-navy mb-3">Holiday Camps</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Seasonal intensive training camps focused on rapid skill
+              acquisition and competitive match-play during school break
+              periods.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="register" class="py-24 bg-navy text-white">
+      <div class="container mx-auto px-6">
+        <div class="bg-gold p-1 md:p-12 rounded-3xl overflow-hidden shadow-2xl">
+          <div
+            class="bg-navy p-8 md:p-16 rounded-2xl grid lg:grid-cols-2 gap-12 items-center"
+          >
+            <div data-aos="fade-right">
+              <h3 class="text-3xl md:text-5xl font-black mb-6">
+                Start Your Journey.
+              </h3>
+              <p class="text-slate-300 mb-8">
+                Our registration process is transparent, including application
+                evaluation and player placement. Scholarship opportunities are
+                available.
+              </p>
+              <ul class="space-y-4 mb-10">
+                <li class="flex items-center space-x-3">
+                  <i class="fas fa-id-card text-gold"></i>
+                  <span>Open to defined youth age groups.</span>
+                </li>
+                <li class="flex items-center space-x-3">
+                  <i class="fas fa-file-signature text-gold"></i>
+                  <span>Transparent fee structure.</span>
+                </li>
+              </ul>
+              <a
+                href="#"
+                class="inline-block bg-gold text-navy px-10 py-4 rounded-full font-black uppercase tracking-widest hover:bg-white transition"
+                >Apply Now</a
+              >
+            </div>
+            <div class="grid grid-cols-2 gap-4" data-aos="fade-left">
+              <div class="bg-slate-800 p-6 rounded-xl text-center">
+                <p class="text-gold text-2xl font-black">Step 1</p>
+                <p class="text-xs uppercase font-bold text-slate-400">
+                  Application
+                </p>
+              </div>
+              <div class="bg-slate-800 p-6 rounded-xl text-center">
+                <p class="text-gold text-2xl font-black">Step 2</p>
+                <p class="text-xs uppercase font-bold text-slate-400">
+                  Evaluation
+                </p>
+              </div>
+              <div class="bg-slate-800 p-6 rounded-xl text-center">
+                <p class="text-gold text-2xl font-black">Step 3</p>
+                <p class="text-xs uppercase font-bold text-slate-400">
+                  Placement
+                </p>
+              </div>
+              <div class="bg-slate-800 p-6 rounded-xl text-center">
+                <p class="text-gold text-2xl font-black">Step 4</p>
+                <p class="text-xs uppercase font-bold text-slate-400">
+                  Training
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="partners" class="py-20 bg-white">
+      <div class="container mx-auto px-6 text-center">
+        <h4
+          class="text-slate-400 font-bold uppercase tracking-widest mb-10 text-sm"
+        >
+          Our Network & Partners
+        </h4>
+        <div
+          class="flex flex-wrap justify-center items-center gap-12 opacity-50 grayscale hover:grayscale-0 transition-all"
+        >
+          <div class="flex flex-col items-center" data-aos="fade-up">
+            <i class="fas fa-handshake text-4xl mb-2 text-navy"></i>
+            <span class="text-xs font-bold uppercase">Local Clubs </span>
+          </div>
+          <div
+            class="flex flex-col items-center"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <i class="fas fa-globe text-4xl mb-2 text-navy"></i>
+            <span class="text-xs font-bold uppercase"
+              >International Scouts
+            </span>
+          </div>
+          <div
+            class="flex flex-col items-center"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <i class="fas fa-graduation-cap text-4xl mb-2 text-navy"></i>
+            <span class="text-xs font-bold uppercase">Education Partners </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="support" class="py-24 bg-slate-50 border-t">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-black text-navy uppercase italic">
+            Support KBFA
+          </h2>
+          <p class="text-slate-500 mt-4">
+            Help us empower the next generation of Gambian talent.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-4 gap-6">
+          <div
+            class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition text-center"
+            data-aos="flip-left"
+          >
+            <i class="fas fa-user-graduate text-gold text-3xl mb-4"></i>
+            <h5 class="font-bold mb-2">Sponsor a Player</h5>
+          </div>
+          <div
+            class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition text-center"
+            data-aos="flip-left"
+            data-aos-delay="100"
+          >
+            <i class="fas fa-tshirt text-gold text-3xl mb-4"></i>
+            <h5 class="font-bold mb-2">Donate Equipment</h5>
+          </div>
+          <div
+            class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition text-center"
+            data-aos="flip-left"
+            data-aos-delay="200"
+          >
+            <i class="fas fa-users text-gold text-3xl mb-4"></i>
+            <h5 class="font-bold mb-2">Partner with Us</h5>
+          </div>
+          <div
+            class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition text-center"
+            data-aos="flip-left"
+            data-aos-delay="300"
+          >
+            <i class="fas fa-hands-helping text-gold text-3xl mb-4"></i>
+            <h5 class="font-bold mb-2">Volunteer</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-slate-900 text-white py-16">
+      <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12">
+        <div>
+          <h4 class="text-gold font-black text-2xl mb-6">KBFA</h4>
+          <p class="text-slate-400">
+            Developing world-class players while creating lasting community
+            impact in Manduar and across The Gambia.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-bold uppercase mb-6">Quick Links</h4>
+          <div class="grid grid-cols-2 gap-4 text-slate-400 text-sm">
+            <a href="#about" class="hover:text-gold">Story</a>
+            <a href="#programs" class="hover:text-gold">Programs</a>
+            <a href="#pathway" class="hover:text-gold">Pathway</a>
+            <a href="#impact" class="hover:text-gold">Community</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-bold uppercase mb-6">Contact Us</h4>
+          <p class="text-slate-400 text-sm mb-2">
+            Location: Manduar, The Gambia
+          </p>
+          <p class="text-slate-400 text-sm mb-4">
+            Email: info@kotoballiacademy.org
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="text-2xl text-gold hover:text-white transition"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+            <a href="#" class="text-2xl text-gold hover:text-white transition"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      // AOS Initialization
+      AOS.init({ duration: 1000, once: false });
+
+      // Mobile Menu Toggle Logic
+      const menuBtn = document.getElementById("menu-btn");
+      const closeBtn = document.getElementById("close-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const mobileLinks = document.querySelectorAll(".mobile-link");
+
+      const toggleMenu = () => {
+        mobileMenu.classList.toggle("hidden-menu");
+        document.body.classList.toggle("overflow-hidden"); // Prevent scroll when menu is open
+      };
+
+      menuBtn.addEventListener("click", toggleMenu);
+      closeBtn.addEventListener("click", toggleMenu);
+
+      // Close menu when a link is clicked
+      mobileLinks.forEach((link) => {
+        link.addEventListener("click", toggleMenu);
+      });
+    </script>
+  </body>
+</html>

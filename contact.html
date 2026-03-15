@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KBFA | Koto Balli Football Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --navy: #1b3664;
+        --gold: #f9d03c;
+      }
+      .bg-navy {
+        background-color: var(--navy);
+      }
+      .text-navy {
+        color: var(--navy);
+      }
+      .bg-gold {
+        background-color: var(--gold);
+      }
+      .text-gold {
+        color: var(--gold);
+      }
+      .border-gold {
+        border-color: var(--gold);
+      }
+      .mobile-menu {
+        transition: transform 0.3s ease-in-out;
+      }
+      .mobile-menu.hidden-menu {
+        transform: translateX(100%);
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 font-sans text-slate-900 overflow-x-hidden">
+    <nav class="bg-navy text-white sticky top-0 z-50 shadow-xl">
+      <div
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <div class="flex items-center space-x-3">
+          <img
+            src="assets/logo.jpeg"
+            alt="KBFA Logo"
+            class="w-12 h-12 rounded-full border-2 border-gold"
+          />
+        </div>
+
+        <div
+          class="hidden lg:flex space-x-8 text-xs font-bold uppercase tracking-widest items-center"
+        >
+          <a href="about.html" class="hover:text-gold transition">About</a>
+          <a href="#pathway" class="hover:text-gold transition">Pathway</a>
+          <a href="#programs" class="hover:text-gold transition">Programs</a>
+          <a href="#showcase" class="hover:text-gold transition">Showcase</a>
+          <a href="#impact" class="hover:text-gold transition">Impact</a>
+          <a
+            href="#support"
+            class="bg-gold text-navy px-5 py-2 rounded shadow-lg hover:bg-white transition"
+            >Support Us</a
+          >
+        </div>
+
+        <button
+          id="menu-btn"
+          class="lg:hidden text-gold text-2xl focus:outline-none"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="fixed inset-0 bg-navy z-40 flex flex-col items-center justify-center space-y-8 text-2xl font-bold uppercase mobile-menu hidden-menu lg:hidden"
+      >
+        <button
+          id="close-btn"
+          class="absolute top-6 right-6 text-gold text-4xl"
+        >
+          &times;
+        </button>
+        <a href="about.html" class="mobile-link">About</a>
+        <a href="#pathway" class="mobile-link">Pathway</a>
+        <a href="#programs" class="mobile-link">Programs</a>
+        <a href="#showcase" class="mobile-link">Showcase</a>
+        <a href="#support" class="text-gold mobile-link">Support KBFA</a>
+      </div>
+    </nav>
+
+    <section class="relative py-20 bg-navy text-white overflow-hidden">
+      <div class="container mx-auto px-6 relative z-10 text-center">
+        <h1
+          class="text-5xl md:text-6xl font-black uppercase italic tracking-tighter"
+          data-aos="fade-down"
+        >
+          Get In <span class="text-gold">Touch</span>
+        </h1>
+        <p
+          class="mt-4 text-slate-300 max-w-xl mx-auto uppercase tracking-widest text-sm font-bold"
+        >
+          Connect with the Future of Gambian Football
+        </p>
+      </div>
+    </section>
+
+    <section class="py-24">
+      <div class="container mx-auto px-6">
+        <div
+          class="bg-white rounded-3xl shadow-2xl overflow-hidden grid lg:grid-cols-2"
+        >
+          <div
+            class="bg-navy p-12 md:p-16 text-white flex flex-col justify-between"
+          >
+            <div data-aos="fade-right">
+              <h2 class="text-3xl font-black mb-8 uppercase tracking-tight">
+                Contact Information
+              </h2>
+
+              <div class="space-y-8">
+                <div class="flex items-start space-x-4">
+                  <div class="bg-gold/10 p-3 rounded-lg text-gold">
+                    <i class="fas fa-map-marker-alt text-xl"></i>
+                  </div>
+                  <div>
+                    <h4
+                      class="font-bold text-gold uppercase text-xs tracking-widest"
+                    >
+                      Location
+                    </h4>
+                    <p class="text-slate-300">
+                      Manduar Village, West Coast Region, The Gambia
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                  <div class="bg-gold/10 p-3 rounded-lg text-gold">
+                    <i class="fas fa-envelope text-xl"></i>
+                  </div>
+                  <div>
+                    <h4
+                      class="font-bold text-gold uppercase text-xs tracking-widest"
+                    >
+                      Email
+                    </h4>
+                    <p class="text-slate-300">info@kotoballiacademy.org</p>
+                  </div>
+                </div>
+
+                <div
+                  class="flex items-start space-x-4 border-2 border-gold/30 p-4 rounded-xl"
+                >
+                  <div class="bg-green-500/10 p-3 rounded-lg text-green-400">
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                  </div>
+                  <div>
+                    <h4
+                      class="font-bold text-green-400 uppercase text-xs tracking-widest"
+                    >
+                      WhatsApp Us
+                    </h4>
+                    <p class="text-slate-300">
+                      Fastest way for player inquiries
+                    </p>
+                    <a
+                      href="https://wa.me/your-number"
+                      class="text-white font-bold hover:text-gold underline transition"
+                      >Start Chat</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-16" data-aos="fade-up">
+              <h4
+                class="font-bold uppercase text-xs tracking-widest mb-6 text-slate-400"
+              >
+                Follow Our Progress
+              </h4>
+              <div class="flex space-x-6">
+                <a
+                  href="#"
+                  class="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center text-gold hover:bg-gold hover:text-navy transition"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a
+                  href="#"
+                  class="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center text-gold hover:bg-gold hover:text-navy transition"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-12 md:p-16" data-aos="fade-left">
+            <h3 class="text-2xl font-black text-navy mb-8 uppercase italic">
+              Send a Message
+            </h3>
+            <form action="#" class="space-y-6">
+              <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                  <label
+                    class="block text-xs font-bold uppercase text-slate-500 mb-2"
+                    >Full Name</label
+                  >
+                  <input
+                    type="text"
+                    class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl outline-none focus:border-gold transition"
+                    placeholder="Lamin Jallow"
+                  />
+                </div>
+                <div>
+                  <label
+                    class="block text-xs font-bold uppercase text-slate-500 mb-2"
+                    >Email Address</label
+                  >
+                  <input
+                    type="email"
+                    class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl outline-none focus:border-gold transition"
+                    placeholder="name@email.com"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label
+                  class="block text-xs font-bold uppercase text-slate-500 mb-2"
+                  >Subject</label
+                >
+                <select
+                  class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl outline-none focus:border-gold transition appearance-none"
+                >
+                  <option>Academy Registration Inquiry</option>
+                  <option>Scouting/Trial Request</option>
+                  <option>Partnership/Sponsorship</option>
+                  <option>General Information</option>
+                </select>
+              </div>
+
+              <div>
+                <label
+                  class="block text-xs font-bold uppercase text-slate-500 mb-2"
+                  >Your Message</label
+                >
+                <textarea
+                  rows="5"
+                  class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl outline-none focus:border-gold transition"
+                  placeholder="Tell us how we can help..."
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full bg-gold text-navy font-black uppercase tracking-widest py-5 rounded-xl hover:bg-navy hover:text-white transition shadow-lg"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="relative h-[450px] w-full bg-slate-200 overflow-hidden shadow-inner">
+        <div class="absolute inset-0 z-10 pointer-events-none transition-all duration-1000 grayscale hover:grayscale-0 bg-navy/5 group">
+             </div>
+
+        <iframe 
+            class="absolute inset-0 w-full h-full grayscale hover:grayscale-0 transition-all duration-700"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15525.143763784532!2d-16.5502621!3d13.298248!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xed60840c5f59079%3A0x6a0c0e7f7b3b3a0!2sManduar%2C%20The%20Gambia!5e0!3m2!1sen!2s!4v1710000000000!5m2!1sen!2s" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+        <div class="absolute bottom-10 left-10 z-20 hidden md:block" data-aos="fade-up">
+            <div class="bg-navy text-white p-6 rounded-2xl shadow-2xl border-b-4 border-gold">
+                <h4 class="text-gold font-black uppercase text-xs tracking-widest mb-2">KBFA Grounds</h4>
+                <p class="text-sm font-bold">Manduar Village</p>
+                <p class="text-xs text-slate-400">West Coast Region, The Gambia</p>
+                <a href="https://maps.google.com" target="_blank" class="mt-4 inline-block text-[10px] uppercase font-black text-gold border border-gold/30 px-3 py-1 rounded hover:bg-gold hover:text-navy transition">
+                    Open in Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-16">
+      <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12">
+        <div>
+          <h4 class="text-gold font-black text-2xl mb-6">KBFA</h4>
+          <p class="text-slate-400">
+            Developing world-class players while creating lasting community
+            impact in Manduar and across The Gambia.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-bold uppercase mb-6">Quick Links</h4>
+          <div class="grid grid-cols-2 gap-4 text-slate-400 text-sm">
+            <a href="#about" class="hover:text-gold">Story</a>
+            <a href="#programs" class="hover:text-gold">Programs</a>
+            <a href="#pathway" class="hover:text-gold">Pathway</a>
+            <a href="#impact" class="hover:text-gold">Community</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-bold uppercase mb-6">Contact Us</h4>
+          <p class="text-slate-400 text-sm mb-2">
+            Location: Manduar, The Gambia
+          </p>
+          <p class="text-slate-400 text-sm mb-4">
+            Email: info@kotoballiacademy.org
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="text-2xl text-gold hover:text-white transition"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+            <a href="#" class="text-2xl text-gold hover:text-white transition"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      // AOS Initialization
+      AOS.init({ duration: 1000, once: false });
+
+      // Mobile Menu Toggle Logic
+      const menuBtn = document.getElementById("menu-btn");
+      const closeBtn = document.getElementById("close-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const mobileLinks = document.querySelectorAll(".mobile-link");
+
+      const toggleMenu = () => {
+        mobileMenu.classList.toggle("hidden-menu");
+        document.body.classList.toggle("overflow-hidden"); // Prevent scroll when menu is open
+      };
+
+      menuBtn.addEventListener("click", toggleMenu);
+      closeBtn.addEventListener("click", toggleMenu);
+
+      // Close menu when a link is clicked
+      mobileLinks.forEach((link) => {
+        link.addEventListener("click", toggleMenu);
+      });
+    </script>
+  </body>
+</html>
